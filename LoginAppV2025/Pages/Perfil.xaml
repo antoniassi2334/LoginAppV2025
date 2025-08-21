@@ -1,0 +1,42 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginAppV2025.Pages.Perfil"
+             Shell.BackgroundColor="Aqua">
+
+    <Grid RowDefinitions="Auto, *">
+        <Grid Grid.Row="0" Margin="10" HorizontalOptions="FillAndExpand">
+            <ImageButton Source="back_arrow.png" 
+                         HeightRequest="30" WidthRequest="30"
+                         HorizontalOptions="Start"
+                         VerticalOptions="Center"
+                          />
+
+            <Label Text="Seu Perfil" 
+                   FontSize="25" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   VerticalOptions="Center" />
+        </Grid>
+
+        <VerticalStackLayout Grid.Row="1" Margin="20" Spacing="20" VerticalOptions="Start">
+            <Image Source="logorumo.png" HeightRequest="150" Aspect="AspectFit" HorizontalOptions="Center" />
+
+            <Frame CornerRadius="10" HasShadow="True" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Nome" FontAttributes="Bold" FontSize="16" TextColor="DarkCyan" />
+                    <Label  Text="Binding Email" x:Name="lblNome" FontSize="18" TextColor="Black" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="10" HasShadow="True" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Email" FontAttributes="Bold" FontSize="16" TextColor="DarkCyan" />
+                    <Label Text="Binding Nome" x:Name="lblEmail" FontSize="18" TextColor="Black" />
+                </VerticalStackLayout>
+            </Frame>
+            <Button Text="Voltar para Home" Clicked="btnVoltar_Clicked" />
+
+        </VerticalStackLayout>
+    </Grid>
+
+</ContentPage>
